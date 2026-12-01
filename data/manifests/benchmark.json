@@ -1,0 +1,11 @@
+{
+  "measured_at_utc": "2026-12-01T05:57:07.033562+00:00",
+  "profile": "small",
+  "input_files": 4,
+  "input_bytes": 100186,
+  "input_rows": 18016,
+  "parquet_scan_seconds": 0.0072,
+  "parquet_scan_rows_per_second": 2491164.9,
+  "process_data_wall_seconds": 0.244,
+  "host_specific": true
+}

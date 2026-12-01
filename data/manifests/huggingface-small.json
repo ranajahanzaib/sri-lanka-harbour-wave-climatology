@@ -1,0 +1,71 @@
+{
+  "source": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily",
+  "license": "CC-BY-4.0 (dataset card)",
+  "revision": "04baf4a936fbae9934d047b77e1c715ed8a195c3",
+  "ingested_at_utc": "2026-12-01T05:57:06.189950+00:00",
+  "profile": "small",
+  "from_year": null,
+  "files": [
+    {
+      "path": "metadata/sites.csv",
+      "bytes": 2651,
+      "sha256": "77e3e179d76f318142a186a7ea88e9fee82914b0e08587a8b5d07b3e4ddb8180",
+      "source_oid": "8cf1c0a86e6c7858eab68ca69318e72ee8f64c06"
+    },
+    {
+      "path": "README.md",
+      "bytes": 375,
+      "sha256": "eeab479f7615399fe8d2485cf59c6c4536562aab2b9a2d42c6319cd90447c5df",
+      "source_oid": "6b8891fdbe301fb64ea2242714ab1fdafc058cc3"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2025/marine.parquet",
+      "bytes": 31901,
+      "sha256": "b00b96846ea2972b4a9e0a09fcc4d8874799214bc38ebb86985efac1d4de0735",
+      "source_oid": "460739fbb070f8bb8eb38703850458f4a71f8ce5"
+    },
+    {
+      "path": "data/marine_reanalysis/year=2026/marine.parquet",
+      "bytes": 29346,
+      "sha256": "810381d1589feff0a93dd436c2875e11eef89da0281e80ad92b0c4d85da6a31f",
+      "source_oid": "d22b1d84cbfbbb83ebfee839159aa059235952df"
+    },
+    {
+      "path": "data/marine_recent/year=2026/marine.parquet",
+      "bytes": 10747,
+      "sha256": "f5a0f735a76249dde7fa1f5afaa8188d33f0bf84cf771ca3308430b27c328411",
+      "source_oid": "248b68edddc329b5439a1f209189b2bdd4faaadc"
+    },
+    {
+      "path": "data/marine_forecasts/year=2026/marine.parquet",
+      "bytes": 28192,
+      "sha256": "35ec2ab61d0d38cfced1b5b9a18b716dcf6a835453b48e0e691ac61e93064236",
+      "source_oid": "822c707b49973c9d3192c9f5c8f5646868eeffff"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2025/weather.parquet",
+      "bytes": 82731,
+      "sha256": "0d27858a9ea9774ff5f9f11af89606e5afe081e9d80ace2d4dc8e4158a819621",
+      "source_oid": "d246d6842e3024da2afaacbcce35dbfcd9f2ecd7"
+    },
+    {
+      "path": "data/weather_reanalysis/year=2026/weather.parquet",
+      "bytes": 76418,
+      "sha256": "dc555d5d190ac0f2b117efd99900d4b8c78cfd6f48785edd1f3886171aa5fc05",
+      "source_oid": "4195502ed904be0f66e1df4f4e916dcbc22f305a"
+    },
+    {
+      "path": "data/weather_recent/year=2026/weather.parquet",
+      "bytes": 25306,
+      "sha256": "ff933ec064a179848015c5d54dfc236c948a356524e63384183ad62e3598e109",
+      "source_oid": "8eb0ef60ff64a0751f5d81eb56a980e6e4c20c0c"
+    },
+    {
+      "path": "data/weather_forecasts/year=2026/weather.parquet",
+      "bytes": 75417,
+      "sha256": "f370524c3caee412add33cff7ae35d3c8950d91aed0d11ff55716f7721c51e49",
+      "source_oid": "72437b3c81d85dd2969aee3fb6f01d3cab3f1cac"
+    }
+  ],
+  "note": "Acquired model-derived dataset; forecast snapshots remain distinct. Coverage does not by itself constitute a long-term climatology."
+}

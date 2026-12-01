@@ -1,0 +1,3513 @@
+{
+  "product_id": "GLOBAL_MULTIYEAR_WAV_001_032",
+  "doi": "10.48670/moi-00022",
+  "catalogue_checked_utc": "2026-12-01T05:49:10.603833+00:00",
+  "product_title": "Global Ocean Waves Reanalysis",
+  "product_description": "GLOBAL_MULTIYEAR_WAV_001_032 for the global wave reanalysis describing past sea states since years 1980. This product also bears the name of WAVERYS within the GLO-HR MFC for correspondence to other global multi-year products like GLORYS. BIORYS. etc. The core of WAVERYS is based on the MFWAM model. a third generation wave model that calculates the wave spectrum. i.e. the distribution of sea state energy in frequency and direction on a 1/5\u00b0 irregular grid. Average wave quantities derived from this wave spectrum such as the SWH (significant wave height) or the average wave period are delivered on a regular 1/5\u00b0 grid with a 3h time step. The wave spectrum is discretized into 30 frequencies obtained from a geometric sequence of first member 0.035 Hz and a reason 7.5. WAVERYS takes into account oceanic currents from the GLORYS12 physical ocean reanalysis and assimilates SWH observed from historical altimetry missions and directional wave spectra from Sentinel 1 SAR from 2017 onwards.",
+  "datasets": [
+    {
+      "dataset_id": "cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m",
+      "version": "202311",
+      "parts": [
+        {
+          "name": "default",
+          "services": [
+            {
+              "name": "files",
+              "format": null,
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "climatology_bounds",
+                  "standard_name": null,
+                  "units": "hours since 1950-1-1",
+                  "time_step_ms": null
+                }
+              ]
+            },
+            {
+              "name": "geoseries",
+              "format": "zarr",
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "climatology_bounds",
+                  "standard_name": null,
+                  "units": "hours since 1950-1-1",
+                  "time_step_ms": null
+                }
+              ]
+            },
+            {
+              "name": "timeseries",
+              "format": "zarr",
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "climatology_bounds",
+                  "standard_name": null,
+                  "units": "hours since 1950-1-1",
+                  "time_step_ms": null
+                }
+              ]
+            },
+            {
+              "name": "wmts",
+              "format": null,
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "climatology_bounds",
+                  "standard_name": null,
+                  "units": "hours since 1950-1-1",
+                  "time_step_ms": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "cmems_mod_glo_wav_my_0.2deg_PT3H-i",
+      "version": "202411",
+      "parts": [
+        {
+          "name": "default",
+          "services": [
+            {
+              "name": "files",
+              "format": null,
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VHM0_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VHM0_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VHM0_WW",
+                  "standard_name": "sea_surface_wind_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR",
+                  "standard_name": "sea_surface_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR_WW",
+                  "standard_name": "sea_surface_wind_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VPED",
+                  "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VSDX",
+                  "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VSDY",
+                  "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM01_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM01_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM01_WW",
+                  "standard_name": "sea_surface_wind_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM10",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTPK",
+                  "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                  "units": "s",
+                  "time_step_ms": null
+                }
+              ]
+            },
+            {
+              "name": "wmts",
+              "format": null,
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VHM0_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VHM0_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VHM0_WW",
+                  "standard_name": "sea_surface_wind_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR",
+                  "standard_name": "sea_surface_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VMDR_WW",
+                  "standard_name": "sea_surface_wind_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VPED",
+                  "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                  "units": "degree",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VSDX",
+                  "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VSDY",
+                  "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM01_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM01_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM01_WW",
+                  "standard_name": "sea_surface_wind_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTM10",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": null
+                },
+                {
+                  "short_name": "VTPK",
+                  "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                  "units": "s",
+                  "time_step_ms": null
+                }
+              ]
+            },
+            {
+              "name": "geoseries",
+              "format": "zarr",
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VHM0_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VHM0_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VHM0_WW",
+                  "standard_name": "sea_surface_wind_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR",
+                  "standard_name": "sea_surface_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR_WW",
+                  "standard_name": "sea_surface_wind_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VPED",
+                  "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VSDX",
+                  "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VSDY",
+                  "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM01_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM01_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM01_WW",
+                  "standard_name": "sea_surface_wind_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM10",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTPK",
+                  "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                }
+              ]
+            },
+            {
+              "name": "timeseries",
+              "format": "zarr",
+              "variables": [
+                {
+                  "short_name": "VHM0",
+                  "standard_name": "sea_surface_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VHM0_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VHM0_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VHM0_WW",
+                  "standard_name": "sea_surface_wind_wave_significant_height",
+                  "units": "m",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR",
+                  "standard_name": "sea_surface_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VMDR_WW",
+                  "standard_name": "sea_surface_wind_wave_from_direction",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VPED",
+                  "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                  "units": "degree",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VSDX",
+                  "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VSDY",
+                  "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                  "units": "m s-1",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM01_SW1",
+                  "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM01_SW2",
+                  "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM01_WW",
+                  "standard_name": "sea_surface_wind_wave_mean_period",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM02",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTM10",
+                  "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                },
+                {
+                  "short_name": "VTPK",
+                  "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                  "units": "s",
+                  "time_step_ms": 10800000.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "cmems_mod_glo_wav_my_0.2deg_static",
+      "version": "202311",
+      "parts": [
+        {
+          "name": "bathy",
+          "services": [
+            {
+              "name": "files",
+              "format": null,
+              "variables": [
+                {
+                  "short_name": "deptho",
+                  "standard_name": "sea_floor_depth_below_geoid",
+                  "units": "m",
+                  "time_step_ms": null
+                }
+              ]
+            },
+            {
+              "name": "wmts",
+              "format": null,
+              "variables": [
+                {
+                  "short_name": "deptho",
+                  "standard_name": "sea_floor_depth_below_geoid",
+                  "units": "m",
+                  "time_step_ms": null
+                }
+              ]
+            },
+            {
+              "name": "static-arco",
+              "format": "zarr",
+              "variables": [
+                {
+                  "short_name": "deptho",
+                  "standard_name": "sea_floor_depth_below_geoid",
+                  "units": "m",
+                  "time_step_ms": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "catalogue": {
+    "products": [
+      {
+        "title": "Global Ocean Waves Reanalysis",
+        "product_id": "GLOBAL_MULTIYEAR_WAV_001_032",
+        "thumbnail_url": "https://mdl-metadata.s3.waw3-1.cloudferro.com/metadata/thumbnails/GLOBAL_MULTIYEAR_WAV_001_032.jpg",
+        "description": "GLOBAL_MULTIYEAR_WAV_001_032 for the global wave reanalysis describing past sea states since years 1980. This product also bears the name of WAVERYS within the GLO-HR MFC for correspondence to other global multi-year products like GLORYS. BIORYS. etc. The core of WAVERYS is based on the MFWAM model. a third generation wave model that calculates the wave spectrum. i.e. the distribution of sea state energy in frequency and direction on a 1/5\u00b0 irregular grid. Average wave quantities derived from this wave spectrum such as the SWH (significant wave height) or the average wave period are delivered on a regular 1/5\u00b0 grid with a 3h time step. The wave spectrum is discretized into 30 frequencies obtained from a geometric sequence of first member 0.035 Hz and a reason 7.5. WAVERYS takes into account oceanic currents from the GLORYS12 physical ocean reanalysis and assimilates SWH observed from historical altimetry missions and directional wave spectra from Sentinel 1 SAR from 2017 onwards.",
+        "digital_object_identifier": "10.48670/moi-00022",
+        "sources": [
+          "Numerical models"
+        ],
+        "processing_level": "Level 4",
+        "production_center": "Mercator Ocean International",
+        "keywords": [
+          "oceanographic-geographical-features",
+          "numerical-model",
+          "sea-surface-secondary-swell-wave-from-direction",
+          "sea-surface-wind-wave-from-direction",
+          "sea-surface-secondary-swell-wave-significant-height",
+          "sea-surface-wind-wave-significant-height",
+          "sea-surface-wave-mean-period-from-variance-spectral-density-second-frequency-moment",
+          "sea-surface-secondary-swell-wave-mean-period",
+          "sea-surface-primary-swell-wave-mean-period",
+          "sea-surface-wave-from-direction-at-variance-spectral-density-maximum",
+          "sea-surface-primary-swell-wave-from-direction",
+          "sea-surface-wave-period-at-variance-spectral-density-maximum",
+          "sea-surface-wave-significant-height",
+          "sea-surface-wave-mean-period-from-variance-spectral-density-inverse-frequency-moment",
+          "sea-surface-wind-wave-mean-period",
+          "sea-surface-primary-swell-wave-significant-height",
+          "sea-floor-depth-below-geoid",
+          "sea-surface-wave-from-direction",
+          "sea-surface-wave-stokes-drift-y-velocity",
+          "sea-surface-wave-stokes-drift-x-velocity",
+          "invariant",
+          "multi-year",
+          "marine-resources",
+          "marine-safety",
+          "coastal-marine-environment",
+          "weather-climate-and-seasonal-forecasting",
+          "global-ocean",
+          "level-4",
+          "significant-wave-height-(swh)"
+        ],
+        "datasets": [
+          {
+            "dataset_id": "cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m",
+            "dataset_name": "Monthly climatology reference period 1993-2020",
+            "product_id": "GLOBAL_MULTIYEAR_WAV_001_032",
+            "digital_object_identifier": "10.48670/moi-00022",
+            "versions": [
+              {
+                "label": "202311",
+                "parts": [
+                  {
+                    "name": "default",
+                    "services": [
+                      {
+                        "service_name": "original-files",
+                        "service_short_name": "files",
+                        "service_format": null,
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-14/native/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m_202311",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "climatology_bounds",
+                            "standard_name": null,
+                            "units": "hours since 1950-1-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "arco-geo-series",
+                        "service_short_name": "geoseries",
+                        "service_format": "zarr",
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-032/arco/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m_202311/timeChunked.zarr",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": null,
+                                "maximum_value": null,
+                                "step": null,
+                                "values": [
+                                  1136073600000,
+                                  1138752000000,
+                                  1141171200000,
+                                  1143849600000,
+                                  1146441600000,
+                                  1149120000000,
+                                  1151712000000,
+                                  1154390400000,
+                                  1157068800000,
+                                  1159660800000,
+                                  1162339200000,
+                                  1164931200000
+                                ],
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": null,
+                                "maximum_value": null,
+                                "step": null,
+                                "values": [
+                                  1136073600000,
+                                  1138752000000,
+                                  1141171200000,
+                                  1143849600000,
+                                  1146441600000,
+                                  1149120000000,
+                                  1151712000000,
+                                  1154390400000,
+                                  1157068800000,
+                                  1159660800000,
+                                  1162339200000,
+                                  1164931200000
+                                ],
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "climatology_bounds",
+                            "standard_name": null,
+                            "units": "hours since 1950-1-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": null,
+                                "maximum_value": null,
+                                "step": null,
+                                "values": [
+                                  1136073600000,
+                                  1138752000000,
+                                  1141171200000,
+                                  1143849600000,
+                                  1146441600000,
+                                  1149120000000,
+                                  1151712000000,
+                                  1154390400000,
+                                  1157068800000,
+                                  1159660800000,
+                                  1162339200000,
+                                  1164931200000
+                                ],
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "nv",
+                                "coordinate_unit": "",
+                                "minimum_value": 0.0,
+                                "maximum_value": 1.0,
+                                "step": 1.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": null
+                              }
+                            ]
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "arco-time-series",
+                        "service_short_name": "timeseries",
+                        "service_format": "zarr",
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-032/arco/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m_202311/geoChunked.zarr",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": null,
+                                "maximum_value": null,
+                                "step": null,
+                                "values": [
+                                  1136073600000,
+                                  1138752000000,
+                                  1141171200000,
+                                  1143849600000,
+                                  1146441600000,
+                                  1149120000000,
+                                  1151712000000,
+                                  1154390400000,
+                                  1157068800000,
+                                  1159660800000,
+                                  1162339200000,
+                                  1164931200000
+                                ],
+                                "chunking_length": 12,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 256,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 256,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": null,
+                                "maximum_value": null,
+                                "step": null,
+                                "values": [
+                                  1136073600000,
+                                  1138752000000,
+                                  1141171200000,
+                                  1143849600000,
+                                  1146441600000,
+                                  1149120000000,
+                                  1151712000000,
+                                  1154390400000,
+                                  1157068800000,
+                                  1159660800000,
+                                  1162339200000,
+                                  1164931200000
+                                ],
+                                "chunking_length": 12,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 256,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 256,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "climatology_bounds",
+                            "standard_name": null,
+                            "units": "hours since 1950-1-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": null,
+                                "maximum_value": null,
+                                "step": null,
+                                "values": [
+                                  1136073600000,
+                                  1138752000000,
+                                  1141171200000,
+                                  1143849600000,
+                                  1146441600000,
+                                  1149120000000,
+                                  1151712000000,
+                                  1154390400000,
+                                  1157068800000,
+                                  1159660800000,
+                                  1162339200000,
+                                  1164931200000
+                                ],
+                                "chunking_length": 12,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "nv",
+                                "coordinate_unit": "",
+                                "minimum_value": 0.0,
+                                "maximum_value": 1.0,
+                                "step": 1.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": null
+                              }
+                            ]
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "wmts",
+                        "service_short_name": "wmts",
+                        "service_format": null,
+                        "uri": "https://wmts.marine.copernicus.eu/teroWmts/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m_202311?service=WMTS&request=GetCapabilities",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "climatology_bounds",
+                            "standard_name": null,
+                            "units": "hours since 1950-1-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      }
+                    ],
+                    "retired_date": null,
+                    "released_date": "2023-11-30T11:00:00.000Z",
+                    "arco_updating_start_date": null,
+                    "arco_updated_date": "2026-04-29T08:07:10.957Z",
+                    "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg-climatology_P1M-m_202311/dataset.stac.json"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "dataset_id": "cmems_mod_glo_wav_my_0.2deg_PT3H-i",
+            "dataset_name": "Mean fields from global wave model MFWAM of Meteo-France with ECMWF forcing",
+            "product_id": "GLOBAL_MULTIYEAR_WAV_001_032",
+            "digital_object_identifier": "10.48670/moi-00022",
+            "versions": [
+              {
+                "label": "202411",
+                "parts": [
+                  {
+                    "name": "default",
+                    "services": [
+                      {
+                        "service_name": "original-files",
+                        "service_short_name": "files",
+                        "service_format": null,
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-14/native/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_PT3H-i_202411",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VHM0_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VHM0_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VHM0_WW",
+                            "standard_name": "sea_surface_wind_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR",
+                            "standard_name": "sea_surface_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR_WW",
+                            "standard_name": "sea_surface_wind_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VPED",
+                            "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VSDX",
+                            "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VSDY",
+                            "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM01_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM01_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM01_WW",
+                            "standard_name": "sea_surface_wind_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM10",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTPK",
+                            "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "wmts",
+                        "service_short_name": "wmts",
+                        "service_format": null,
+                        "uri": "https://wmts.marine.copernicus.eu/teroWmts/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_PT3H-i_202411?service=WMTS&request=GetCapabilities",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VHM0_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VHM0_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VHM0_WW",
+                            "standard_name": "sea_surface_wind_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR",
+                            "standard_name": "sea_surface_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VMDR_WW",
+                            "standard_name": "sea_surface_wind_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VPED",
+                            "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VSDX",
+                            "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VSDY",
+                            "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM01_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM01_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM01_WW",
+                            "standard_name": "sea_surface_wind_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTM10",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          },
+                          {
+                            "short_name": "VTPK",
+                            "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "arco-geo-series",
+                        "service_short_name": "geoseries",
+                        "service_format": "zarr",
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-032/arco/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_PT3H-i_202411/timeChunked.zarr",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VHM0_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VHM0_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VHM0_WW",
+                            "standard_name": "sea_surface_wind_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR",
+                            "standard_name": "sea_surface_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR_WW",
+                            "standard_name": "sea_surface_wind_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VPED",
+                            "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VSDX",
+                            "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VSDY",
+                            "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM01_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM01_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM01_WW",
+                            "standard_name": "sea_surface_wind_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM10",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTPK",
+                            "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 1,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "arco-time-series",
+                        "service_short_name": "timeseries",
+                        "service_format": "zarr",
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-geo-032/arco/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_PT3H-i_202411/geoChunked.zarr",
+                        "variables": [
+                          {
+                            "short_name": "VHM0",
+                            "standard_name": "sea_surface_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VHM0_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VHM0_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VHM0_WW",
+                            "standard_name": "sea_surface_wind_wave_significant_height",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR",
+                            "standard_name": "sea_surface_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VMDR_WW",
+                            "standard_name": "sea_surface_wind_wave_from_direction",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VPED",
+                            "standard_name": "sea_surface_wave_from_direction_at_variance_spectral_density_maximum",
+                            "units": "degree",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VSDX",
+                            "standard_name": "sea_surface_wave_stokes_drift_x_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VSDY",
+                            "standard_name": "sea_surface_wave_stokes_drift_y_velocity",
+                            "units": "m s-1",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM01_SW1",
+                            "standard_name": "sea_surface_primary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM01_SW2",
+                            "standard_name": "sea_surface_secondary_swell_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM01_WW",
+                            "standard_name": "sea_surface_wind_wave_mean_period",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM02",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTM10",
+                            "standard_name": "sea_surface_wave_mean_period_from_variance_spectral_density_inverse_frequency_moment",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "short_name": "VTPK",
+                            "standard_name": "sea_surface_wave_period_at_variance_spectral_density_maximum",
+                            "units": "s",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "time",
+                                "coordinate_unit": "milliseconds since 1970-01-01 00:00:00Z (no leap seconds)",
+                                "minimum_value": 315532800000.0,
+                                "maximum_value": 1790802000000.0,
+                                "step": 10800000.0,
+                                "values": null,
+                                "chunking_length": 17720,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "t"
+                              },
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 8,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 4,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      }
+                    ],
+                    "retired_date": null,
+                    "released_date": "2024-11-26T13:00:00.000Z",
+                    "arco_updating_start_date": null,
+                    "arco_updated_date": "2026-11-23T08:14:26.304Z",
+                    "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_PT3H-i_202411/dataset.stac.json"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "dataset_id": "cmems_mod_glo_wav_my_0.2deg_static",
+            "dataset_name": "cmems_mod_glo_wav_my_0.2deg_static",
+            "product_id": "GLOBAL_MULTIYEAR_WAV_001_032",
+            "digital_object_identifier": "10.48670/moi-00022",
+            "versions": [
+              {
+                "label": "202311",
+                "parts": [
+                  {
+                    "name": "bathy",
+                    "services": [
+                      {
+                        "service_name": "original-files",
+                        "service_short_name": "files",
+                        "service_format": null,
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-native-14/native/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_static_202311/WAVERYSV1_bathymeter.nc",
+                        "variables": [
+                          {
+                            "short_name": "deptho",
+                            "standard_name": "sea_floor_depth_below_geoid",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "wmts",
+                        "service_short_name": "wmts",
+                        "service_format": null,
+                        "uri": "https://wmts.marine.copernicus.eu/teroWmts/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_static_202311--ext--bathy?service=WMTS&request=GetCapabilities",
+                        "variables": [
+                          {
+                            "short_name": "deptho",
+                            "standard_name": "sea_floor_depth_below_geoid",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": []
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      },
+                      {
+                        "service_name": "static-arco",
+                        "service_short_name": "static-arco",
+                        "service_format": "zarr",
+                        "uri": "https://s3.waw3-1.cloudferro.com/mdl-arco-time-032/arco/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_static_202311--ext--bathy/static.zarr",
+                        "variables": [
+                          {
+                            "short_name": "deptho",
+                            "standard_name": "sea_floor_depth_below_geoid",
+                            "units": "m",
+                            "bbox": [
+                              -180.0,
+                              -89.80000305175781,
+                              179.8000030517578,
+                              89.80000305175781
+                            ],
+                            "coordinates": [
+                              {
+                                "coordinate_id": "latitude",
+                                "coordinate_unit": "degrees_north",
+                                "minimum_value": -89.80000305175781,
+                                "maximum_value": 89.80000305175781,
+                                "step": 0.200000006796788,
+                                "values": null,
+                                "chunking_length": 899,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "y"
+                              },
+                              {
+                                "coordinate_id": "longitude",
+                                "coordinate_unit": "degrees_east",
+                                "minimum_value": -180.0,
+                                "maximum_value": 179.8000030517578,
+                                "step": 0.19999999321454628,
+                                "values": null,
+                                "chunking_length": 512,
+                                "chunk_type": null,
+                                "chunk_reference_coordinate": null,
+                                "chunk_geometric_factor": null,
+                                "axis": "x"
+                              }
+                            ]
+                          }
+                        ],
+                        "platforms_metadata": null,
+                        "arco_sparse_type": null
+                      }
+                    ],
+                    "retired_date": null,
+                    "released_date": "2023-11-30T11:00:00.000Z",
+                    "arco_updating_start_date": null,
+                    "arco_updated_date": null,
+                    "url_metadata": "https://s3.waw3-1.cloudferro.com/mdl-metadata/metadata/GLOBAL_MULTIYEAR_WAV_001_032/cmems_mod_glo_wav_my_0.2deg_static_202311--ext--bathy/dataset.stac.json"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "product_user_manual": "https://documentation.marine.copernicus.eu/PUM/CMEMS-GLO-PUM-001-032.pdf",
+        "quality_information_document": "https://documentation.marine.copernicus.eu/QUID/CMEMS-GLO-QUID-001-032.pdf",
+        "synthesis_quality_overview": "https://documentation.marine.copernicus.eu/SQO/CMEMS-GLO-SQO-001-032.pdf"
+      }
+    ]
+  },
+  "selection_guidance": "Current dataset ids, versions, variable units and time step are from the official catalogue. Direction variables use source conventions recorded in their standard names."
+}

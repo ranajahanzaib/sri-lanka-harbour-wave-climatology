@@ -1,0 +1,231 @@
+{
+  "dataset": "Sri Lankan Fisheries Weather and Marine Dataset",
+  "source": "https://huggingface.co/datasets/tharinduperera/sl-fisheries-weather-daily",
+  "license": "CC BY 4.0",
+  "dataset_attribution": "Open-Meteo (ERA5 and ECMWF); dataset card",
+  "processing_time_utc": "2026-12-01T09:09:59.136228+00:00",
+  "revision": "04baf4a936fbae9934d047b77e1c715ed8a195c3",
+  "profile": "small profile; records limited to downloaded source files",
+  "registry": {
+    "site_count": 16,
+    "harbour_count": 15,
+    "coastal_area_count": 1,
+    "verified_count": 16
+  },
+  "date_start": "2025-01-01",
+  "date_end": "2026-12-07",
+  "unique_sites_seen": 16,
+  "sources": {
+    "marine_forecasts": {
+      "rows": 5936,
+      "date_start": "2026-10-08",
+      "date_end": "2026-12-07",
+      "models": [
+        "ecmwf_wam"
+      ],
+      "sites": [
+        "ambalangoda",
+        "beruwala",
+        "chilaw",
+        "dikkowita",
+        "galle",
+        "kalpitiya",
+        "kudawella",
+        "mirissa",
+        "myliddy",
+        "negombo",
+        "nilwella",
+        "puranawella",
+        "puttalam",
+        "tangalle",
+        "trincomalee",
+        "valaichchenai"
+      ],
+      "missing": {
+        "wave_height_max": 0,
+        "wave_period_max": 0,
+        "wave_direction_dominant": 0
+      },
+      "unique_site_local_days": 976,
+      "expected_registry_site_days_in_date_span": 976,
+      "site_day_coverage_percent": 100.0,
+      "multi_snapshot_site_days": 944,
+      "distinct_snapshot_ids": 54
+    },
+    "marine_reanalysis": {
+      "rows": 11104,
+      "date_start": "2025-01-01",
+      "date_end": "2026-11-25",
+      "models": [
+        "era5_ocean"
+      ],
+      "sites": [
+        "ambalangoda",
+        "beruwala",
+        "chilaw",
+        "dikkowita",
+        "galle",
+        "kalpitiya",
+        "kudawella",
+        "mirissa",
+        "myliddy",
+        "negombo",
+        "nilwella",
+        "puranawella",
+        "puttalam",
+        "tangalle",
+        "trincomalee",
+        "valaichchenai"
+      ],
+      "missing": {
+        "wave_height_max": 0,
+        "wave_period_max": 0,
+        "wave_direction_dominant": 0
+      },
+      "unique_site_local_days": 11104,
+      "expected_registry_site_days_in_date_span": 11104,
+      "site_day_coverage_percent": 100.0,
+      "multi_snapshot_site_days": 0,
+      "distinct_snapshot_ids": 1
+    },
+    "marine_recent": {
+      "rows": 976,
+      "date_start": "2026-10-01",
+      "date_end": "2026-11-30",
+      "models": [
+        "ecmwf_wam"
+      ],
+      "sites": [
+        "ambalangoda",
+        "beruwala",
+        "chilaw",
+        "dikkowita",
+        "galle",
+        "kalpitiya",
+        "kudawella",
+        "mirissa",
+        "myliddy",
+        "negombo",
+        "nilwella",
+        "puranawella",
+        "puttalam",
+        "tangalle",
+        "trincomalee",
+        "valaichchenai"
+      ],
+      "missing": {
+        "wave_height_max": 0,
+        "wave_period_max": 0,
+        "wave_direction_dominant": 0
+      },
+      "unique_site_local_days": 976,
+      "expected_registry_site_days_in_date_span": 976,
+      "site_day_coverage_percent": 100.0,
+      "multi_snapshot_site_days": 0,
+      "distinct_snapshot_ids": 1
+    }
+  },
+  "quality": {
+    "marine_rows": 18016,
+    "duplicate_key_rows": 0,
+    "unknown_site_ids": [],
+    "invalid_direction_rows": 0,
+    "missing_values": {
+      "wave_height_max": 0,
+      "wave_period_max": 0,
+      "wave_direction_dominant": 0
+    },
+    "direction_360_equivalent_to_zero_rows": 7,
+    "source_files": {
+      "marine_forecasts": 5936,
+      "marine_reanalysis": 11104,
+      "marine_recent": 976,
+      "weather_forecasts": 5936,
+      "weather_reanalysis": 11104,
+      "weather_recent": 976
+    }
+  },
+  "schema": {
+    "marine_forecasts": [
+      "site_id",
+      "date_local",
+      "model",
+      "snapshot_id",
+      "wave_height_max",
+      "wave_period_max",
+      "wave_direction_dominant"
+    ],
+    "marine_reanalysis": [
+      "site_id",
+      "date_local",
+      "model",
+      "snapshot_id",
+      "wave_height_max",
+      "wave_period_max",
+      "wave_direction_dominant"
+    ],
+    "marine_recent": [
+      "site_id",
+      "date_local",
+      "model",
+      "snapshot_id",
+      "wave_height_max",
+      "wave_period_max",
+      "wave_direction_dominant"
+    ],
+    "weather_forecasts": [
+      "site_id",
+      "date_local",
+      "model",
+      "snapshot_id",
+      "precipitation_sum",
+      "precipitation_hours",
+      "wind_speed_10m_max",
+      "wind_speed_10m_mean",
+      "wind_direction_10m_dominant",
+      "temperature_2m_mean",
+      "temperature_2m_max",
+      "temperature_2m_min",
+      "relative_humidity_2m_mean",
+      "pressure_msl_mean"
+    ],
+    "weather_reanalysis": [
+      "site_id",
+      "date_local",
+      "model",
+      "snapshot_id",
+      "precipitation_sum",
+      "precipitation_hours",
+      "wind_speed_10m_max",
+      "wind_speed_10m_mean",
+      "wind_direction_10m_dominant",
+      "temperature_2m_mean",
+      "temperature_2m_max",
+      "temperature_2m_min",
+      "relative_humidity_2m_mean",
+      "pressure_msl_mean"
+    ],
+    "weather_recent": [
+      "site_id",
+      "date_local",
+      "model",
+      "snapshot_id",
+      "precipitation_sum",
+      "precipitation_hours",
+      "wind_speed_10m_max",
+      "wind_speed_10m_mean",
+      "wind_direction_10m_dominant",
+      "temperature_2m_mean",
+      "temperature_2m_max",
+      "temperature_2m_min",
+      "relative_humidity_2m_mean",
+      "pressure_msl_mean"
+    ]
+  },
+  "limitations": [
+    "These are model-derived daily harbour estimates, not buoy observations.",
+    "The current acquisition is a recent development subset and does not support a 1991\u20132020 climatology.",
+    "Snapshot identity is retained; forecast snapshots must be selected explicitly and not counted as independent days.",
+    "Dataset field names are preserved. The dataset card does not describe all aggregation semantics or units."
+  ]
+}
