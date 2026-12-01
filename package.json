@@ -1,0 +1,10 @@
+{
+  "name": "littoral-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.6.3",
+  "scripts": {
+    "dev": "pnpm --filter littoral-atlas dev",
+    "build": "pnpm --filter littoral-atlas build",
+    "lint": "pnpm --filter littoral-atlas lint"
+  }
+}

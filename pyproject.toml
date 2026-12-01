@@ -1,0 +1,26 @@
+[project]
+name = "littoral-data"
+version = "0.1.0"
+description = "Reproducible data acquisition and analysis for the Sri Lanka Wave Atlas"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb",
+    "numpy>=2.5.5",
+    "polars",
+    "pyarrow",
+    "xarray>=2026.9.0",
+]
+
+[project.optional-dependencies]
+remote = [
+    "cdsapi>=0.7.7",
+    "copernicusmarine>=2.5.2",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
