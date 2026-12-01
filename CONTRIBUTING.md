@@ -1,46 +1,33 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions to LITTORAL are welcome. Open an issue to discuss a substantial change, then submit a pull request with a clear summary, relevant evidence, and any user-facing documentation updates.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Use the [run locally](README.md#run-locally) instructions to install dependencies and start the application. Create a branch for your change:
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```bash
+git switch -c describe-your-change
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+Before submitting a pull request, run the checks relevant to the files you changed:
 
-   ```bash
-   git checkout -b feature-name
-   ```
+```bash
+uv run --frozen ruff check scripts tests
+make test
+pnpm --filter littoral-atlas lint
+pnpm --filter littoral-edge exec tsc -p tsconfig.json
+make build
+```
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+The Python data validation command is `make validate-data`; it requires the acquired source files. CI runs the Python lint and tests, source-data validation, frontend lint and static build, Worker type check, and Rust formatting, tests, Clippy, and build checks.
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+## Data and scientific changes
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
+Keep raw source records and their provenance intact. Document source versions, access dates, licenses, units, temporal coverage, and transformations for new data. Do not present model output as observation, imply accuracy without independent validation, or fill missing spatial fields with invented values. Review [data licensing](docs/data-licensing.md) before adding or redistributing a dataset.
 
-6. **Push Changes**: Push your changes to your fork:
+Do not include credentials, private data, downloaded caches, or generated build output in a contribution. Use `.env.example` to identify supported local configuration; submit no populated environment files.
 
-   ```bash
-   git push origin feature-name
-   ```
+## Issues and pull requests
 
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Use the issue templates to report reproducible problems or propose changes. Pull requests should explain the behavior change, note relevant data or scientific implications, and state which checks were run. Link related issues when applicable.

@@ -1,10 +1,14 @@
-Fixes #<issue_number_goes_here>
+## Summary
 
-> It's a good idea to open an issue first for discussion.
+Describe the change and its motivation.
 
-**Description**
-A brief summary of what this PR does and why.
+## Data and scientific impact
+
+Describe changes to data, methods, interpretation, or source attribution. Use “Not applicable” when none apply.
+
+## Checks
 
 - [ ] Tests pass
-- [ ] README updated if needed
-- [ ] No breaking changes (or described below)
+- [ ] Documentation and attribution updated where needed
+- [ ] No credentials, private data, or generated build output added
+- [ ] Breaking changes are described above

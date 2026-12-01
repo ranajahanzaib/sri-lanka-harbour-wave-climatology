@@ -1,0 +1,183 @@
+openapi: 3.1.0
+info:
+  title: LITTORAL Harbour Data API
+  version: 0.1.0
+  description: Read-only local DuckDB API over the acquired harbour Parquet dataset.
+servers:
+  - url: http://127.0.0.1:8080
+paths:
+  /api/v1/health:
+    get:
+      operationId: health
+      responses:
+        "200":
+          description: API process health.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [status, service, mode]
+                properties:
+                  status: { const: ok }
+                  service: { const: littoral-api }
+                  mode: { const: read-only-parquet }
+  /api/v1/datasets:
+    get:
+      operationId: getDatasetAudit
+      responses:
+        "200":
+          description: Dataset source audit and version metadata.
+          content:
+            application/json:
+              schema: { type: object }
+  /api/v1/harbours:
+    get:
+      operationId: listHarbours
+      responses:
+        "200":
+          description: Registered harbour and coastal sampling locations.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [dataset_version, sites]
+                properties:
+                  dataset_version: { type: string }
+                  sites: { type: array, items: { type: object } }
+  /api/v1/harbours/{site_id}/series:
+    get:
+      operationId: getHarbourSeries
+      parameters:
+        - $ref: "#/components/parameters/siteId"
+        - $ref: "#/components/parameters/source"
+        - name: start
+          in: query
+          schema: { type: string, format: date }
+        - name: end
+          in: query
+          schema: { type: string, format: date }
+        - name: snapshot
+          in: query
+          schema:
+            type: string
+            enum: [latest, earliest, same-day, fixed-lead, all]
+            default: latest
+        - name: lead_days
+          in: query
+          description: Required when snapshot=fixed-lead.
+          schema: { type: integer, minimum: 0 }
+      responses:
+        "200":
+          description: Source rows selected according to an explicit snapshot policy.
+          content:
+            application/json:
+              schema:
+                type: object
+                required:
+                  [
+                    dataset_version,
+                    site_id,
+                    source,
+                    snapshot_policy,
+                    row_count,
+                    records,
+                  ]
+                properties:
+                  dataset_version: { type: string }
+                  site_id: { type: string }
+                  source: { type: string }
+                  snapshot_policy: { type: string }
+                  row_count: { type: integer, maximum: 5000 }
+                  records:
+                    type: array
+                    items:
+                      type: object
+                      required: [site_id, date_local, model, snapshot_id]
+                      properties:
+                        site_id: { type: string }
+                        date_local: { type: string, format: date }
+                        model: { type: string }
+                        snapshot_id: { type: string }
+                        wave_height_max: { type: [number, "null"] }
+                        wave_period_max: { type: [number, "null"] }
+                        wave_direction_dominant: { type: [number, "null"] }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "413": { $ref: "#/components/responses/TooLarge" }
+        "504": { $ref: "#/components/responses/Timeout" }
+        "500": { $ref: "#/components/responses/InternalError" }
+  /api/v1/harbours/{site_id}/climatology:
+    get:
+      operationId: getHarbourMonthlySummary
+      parameters:
+        - $ref: "#/components/parameters/siteId"
+        - $ref: "#/components/parameters/source"
+      responses:
+        "200":
+          description: Descriptive summaries of available rows grouped by calendar month; this is not a climatological normal.
+          content:
+            application/json:
+              schema: { type: object }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "504": { $ref: "#/components/responses/Timeout" }
+        "500": { $ref: "#/components/responses/InternalError" }
+  /api/v1/harbours/{site_id}/exceedance:
+    get:
+      operationId: getHarbourExceedance
+      parameters:
+        - $ref: "#/components/parameters/siteId"
+        - $ref: "#/components/parameters/source"
+        - name: threshold
+          in: query
+          required: true
+          schema: { type: number }
+      responses:
+        "200":
+          description: Empirical sample probability of daily source values greater than or equal to the threshold; not time-weighted.
+          content:
+            application/json:
+              schema: { type: object }
+        "400": { $ref: "#/components/responses/BadRequest" }
+        "504": { $ref: "#/components/responses/Timeout" }
+        "500": { $ref: "#/components/responses/InternalError" }
+components:
+  parameters:
+    siteId:
+      name: site_id
+      in: path
+      required: true
+      schema: { type: string, pattern: "^[A-Za-z0-9_-]{1,64}$" }
+    source:
+      name: source
+      in: query
+      schema:
+        type: string
+        enum: [marine_reanalysis, marine_recent, marine_forecasts]
+        default: marine_reanalysis
+  responses:
+    BadRequest:
+      description: Invalid source, site ID, date, range, snapshot policy, or threshold.
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    TooLarge:
+      description: Series exceeds the configured row limit.
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    InternalError:
+      description: Local dataset or query execution error.
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+    Timeout:
+      description: Query exceeded the response deadline; an already-running native DuckDB task may still finish in the background.
+      content:
+        application/json:
+          schema: { $ref: "#/components/schemas/Error" }
+  schemas:
+    Error:
+      type: object
+      required: [error, message]
+      properties:
+        error: { type: string }
+        message: { type: string }
