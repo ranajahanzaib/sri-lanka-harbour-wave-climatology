@@ -1,0 +1,30 @@
+{
+  "name": "littoral-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack --hostname 0.0.0.0",
+    "build": "next build --webpack",
+    "build:static": "NEXT_OUTPUT_STATIC=true next build --webpack",
+    "start": "next start --hostname 0.0.0.0",
+    "lint": "eslint .",
+    "pages:dev": "wrangler pages dev out --port 8788",
+    "pages:deploy": "pnpm build:static && wrangler pages deploy out --project-name ${CLOUDFLARE_PAGES_PROJECT:-littoral-atlas}"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "latest",
+    "wrangler": "latest",
+    "typescript": "^6.0.0"
+  }
+}
